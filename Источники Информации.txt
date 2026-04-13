@@ -1,0 +1,141 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Источники информации</title>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Источники информации</title>
+    <style>
+        body {
+            font-family: Arial, sans-serif;
+            line-height: 1.6;
+            margin: 20px;
+            background-color: #fff0f6; /* Нежно-розовый фон */
+            color: #333;
+        }
+        h1 {
+            text-align: center;
+            color: #d36ca0; /* Глубокий розовый цвет заголовка */
+            font-family: 'Georgia', serif;
+        }
+        h2 {
+            color: #b4649f; /* Более мягкий розовый для подзаголовков */
+            border-bottom: 2px solid #f7c8d1; /* Легкая линия разделения */
+            padding-bottom: 5px;
+        }
+        .section {
+            margin-bottom: 40px;
+        }
+        img {
+            max-width: 100%;
+            height: auto;
+            display: block;
+            margin: 10px auto;
+            border-radius: 15px;
+            border: 3px solid #f7c8d1; /* Рамка в нежно-розовом цвете */
+        }
+        .gallery {
+            display: flex;
+            flex-wrap: wrap;
+            gap: 15px;
+            justify-content: center;
+        }
+        .card {
+            background-color: #fff3f8; /* Светлый розовый фон карт */
+            padding: 15px;
+            border-radius: 15px;
+            box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+            max-width: 350px;
+            transition: transform 0.2s, box-shadow 0.2s;
+        }
+        .card:hover {
+            transform: translateY(-5px);
+            box-shadow: 0 8px 16px rgba(0,0,0,0.2);
+        }
+        p {
+            margin-top: 10px;
+        }
+        ul {
+            margin-left: 20px;
+        }
+        footer {
+            text-align: center;
+            padding: 15px;
+            background-color: #ffe4e9;
+            border-top: 2px solid #f7c8d1;
+            margin-top: 40px;
+            font-size: 14px;
+        }
+        /* Дополнительные стили для текста и выделений */
+        .highlight {
+            color: #c05a7a;
+            font-weight: bold;
+        }
+
+	#facts {
+            max-width: 800px;
+            margin: 0 auto 40px;
+            padding: 10px;
+            background-color: #fff0f6;
+            border-radius: 10px;
+            border: 2px solid #f7c8d1;
+        }
+        #facts p {
+            display: none;
+        }
+        #facts p.active {
+            display: block;
+        }
+        .nav-buttons {
+            text-align: center;
+            margin-top: 10px;
+        }
+        button {
+            background-color: #eeb0c4;
+            border: none;
+            padding: 8px 16px;
+            margin: 0 10px;
+            border-radius: 5px;
+            cursor: pointer;
+            font-size: 14px;
+        }
+        button:hover {
+            background-color: #d36ca0;
+            color: #fff;
+        }
+	
+	.styled-link {
+  display: inline-block;
+  padding: 10px 20px;
+  background-color: #ffb6c1; /* нежно-розовый фон */
+  color: #fff; /* цвет текста */
+  text-decoration: none; /* убрать подчеркивание */
+  border-radius: 8px; /* скругление углов */
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1); /* тень */
+  font-weight: bold;
+  transition: background-color 0.3s, transform 0.2s;
+}
+
+.styled-link:hover {
+  background-color: #d36ca0; /* более насыщенный цвет при наведении */
+  transform: translateY(-2px); /* легкий подъем при наведении */
+}
+ 	 }
+    </style>
+</head>
+<body>
+
+
+
+
+
+
+
+
+
+
+
+</body>
+</html>
